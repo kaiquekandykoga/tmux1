@@ -70,6 +70,12 @@ def matches(name, value):
         return kind == "WezTerm 20240203-110809-5046fc22" and {
             "sixel", "overline", "sync", "usstyle"} <= features and \
             "margins" not in features
+    if name == "XDA-obentou":
+        return kind == "obentou 0.4.0" and {
+            "256", "RGB", "bpaste", "clipboard", "mouse",
+            "strikethrough", "title", "ccolour", "cstyle", "extkeys",
+            "focus", "hyperlinks", "osc7", "overline", "progressbar",
+            "sync", "usstyle"} <= features and "margins" not in features
     if name == "sync":
         return "sync" in features
     if name.startswith("kitty-graphics"):
@@ -87,6 +93,7 @@ reports = [
     ("XDA-kitty-nosync", b"\033P>|kitty(0.43.0)\033\\"),
     ("XDA-ghostty", b"\033P>|ghostty 1.2.0\033\\"),
     ("XDA-WezTerm", b"\033P>|WezTerm 20240203-110809-5046fc22\033\\"),
+    ("XDA-obentou", b"\033P>|obentou 0.4.0\033\\"),
     ("sync", b"\033[?2026;2$y"),
     ("kitty-graphics", b"\033_Gi=31;OK\033\\"),
     ("kitty-graphics-disabled", b"\033_Gi=31;OK\033\\"),

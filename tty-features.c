@@ -730,6 +730,20 @@ tty_default_features(struct client *c, const char *name, u_int version)
 			      "sync,"
 			      "usstyle"
 		},
+		{ .name = "obentou",
+		  /* DECSLRM, DECFRA and sixel are added from primary DA. */
+		  .features = TTY_FEATURES_BASE_MODERN_XTERM ","
+			      "ccolour,"
+			      "cstyle,"
+			      "extkeys,"
+			      "focus,"
+			      "hyperlinks,"
+			      "osc7,"
+			      "overline,"
+			      "progressbar,"
+			      "sync,"
+			      "usstyle"
+		},
 		{ .name = "Rio",
 		  .features = TTY_FEATURES_BASE_MODERN_XTERM ","
 			      "ccolour,"
